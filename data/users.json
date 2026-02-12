@@ -1,0 +1,128 @@
+[
+  {
+    "userId": "8d7d1e0c-62a6-4c75-9934-de7e6d6ac91d",
+    "name": "rajesh",
+    "email": "rajesh@gmail.com",
+    "password": "432230498",
+    "role": "CUSTOMER"
+  },
+  {
+    "userId": "756ba527-0508-46b4-a6a9-9929b8c4f0e3",
+    "name": "Rajesh",
+    "email": "rajesh@gmaol.com",
+    "password": "514242673",
+    "role": "ADMIN"
+  },
+  {
+    "userId": "6214f7fc-cc15-45f9-8470-68fac6f70fe8",
+    "name": "Vara",
+    "email": "vara@gmail.com",
+    "password": "-1193362613",
+    "role": "CUSTOMER"
+  },
+  {
+    "userId": "7e991eea-64b6-4fe0-bb36-c866e64563c2",
+    "name": "Hemalatha",
+    "email": "hema@gmail.com",
+    "password": "-711001854",
+    "role": "ADMIN"
+  },
+  {
+    "userId": "324386e0-bd76-4661-a3b4-797bc2b687b4",
+    "name": "kavya",
+    "email": "kavya@gmail.com",
+    "password": "40695513",
+    "role": "CUSTOMER"
+  },
+  {
+    "userId": "7a1b2054-7e68-4436-9412-a83729c9614c",
+    "name": "Admin@gmail.com",
+    "email": "admin@gmail.com",
+    "password": "2025175488",
+    "role": "ADMIN"
+  },
+  {
+    "userId": "91d1a84b-2b9f-4eec-84ad-71b575fbe69c",
+    "name": "SUBBU",
+    "email": "subbu062@gmail.com",
+    "password": "1420193571",
+    "role": "CUSTOMER"
+  },
+  {
+    "userId": "365233dc-e9ef-4652-88bb-c0a1c4e48beb",
+    "name": "Chintu",
+    "email": "chintu@gmail.com",
+    "password": "1450575490",
+    "role": "CUSTOMER"
+  },
+  {
+    "userId": "53dfd628-f91d-45a3-85ad-fffcbcbc8cc6",
+    "name": "Dhannina Srinivasa Santha Kumar",
+    "email": "sr@gmail.com",
+    "password": "1450575490",
+    "role": "CUSTOMER"
+  },
+  {
+    "userId": "f2125cec-bd14-40dd-9842-64a87b77db9e",
+    "name": "Arun",
+    "email": "arun@gmail.com",
+    "password": "-1132087365",
+    "role": "CUSTOMER"
+  },
+  {
+    "userId": "aa81fe48-150a-4f11-b171-9650fb7a5d13",
+    "name": "Rohit",
+    "email": "rohit@gmail.com",
+    "password": "-1077712089",
+    "role": "CUSTOMER"
+  },
+  {
+    "userId": "f8209a0e-4866-4b32-9f8a-963c5c9628dd",
+    "name": "rajesh",
+    "email": "srinu@gmail.com",
+    "password": "-920129886",
+    "role": "ADMIN"
+  },
+  {
+    "userId": "d75b3769-fc60-49ab-bea2-b8312f67ace5",
+    "name": "venu",
+    "email": "venu@gmail.com",
+    "password": "-2034361369",
+    "role": "ADMIN"
+  },
+  {
+    "userId": "9ac1d6b0-47d5-4586-8cad-dfccbfae8067",
+    "name": "jhgf",
+    "email": "asdfgh@gmail.com",
+    "password": "-718610668",
+    "role": "CUSTOMER"
+  },
+  {
+    "userId": "53e029bd-b2e2-4f5a-8e04-c83f6401316e",
+    "name": "Ram",
+    "email": "ram@sdf.com",
+    "password": "444510133",
+    "role": "CUSTOMER"
+  },
+  {
+    "userId": "0985d4a7-e2b7-4225-89b9-14d8f09dbf5c",
+    "name": "Achyuta",
+    "email": "achyuta@gmail.com",
+    "password": "-19468331",
+    "role": "CUSTOMER"
+  },
+  {
+    "userId": "69a1bcb6-f680-4d46-9e6d-4a957703fa1a",
+    "name": "Karishma",
+    "email": "karishma@gmail.com",
+    "password": "731728231",
+    "role": "CUSTOMER"
+  },
+  {
+    "userId": "c88bfd1a-58cd-455f-9b2a-8282adc5e016",
+    "name": "bhanu",
+    "email": "bhanu@gmail.com",
+    "password": "1450575490",
+    "role": "CUSTOMER"
+  }
+]

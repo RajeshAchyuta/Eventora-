@@ -1,0 +1,11 @@
+import java.util.Scanner;
+class Insta{
+	String username = sc.next();
+	int password = sc.nextInt();
+
+	String getter(String username){
+	System.out.print(username);
+	return 
+	}
+
+}

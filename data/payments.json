@@ -1,0 +1,146 @@
+[
+  {
+    "paymentId": "1ff2d498-7913-4df5-a39f-102a0cd06b1a",
+    "bookingId": "9da86e2a-f07c-439b-a232-8c0f7868b5f2",
+    "method": "UPI",
+    "amount": 1020.0,
+    "status": "FAILED",
+    "paymentDate": "2026-01-30"
+  },
+  {
+    "paymentId": "ebe1e1b7-443c-4bd2-a397-12af393ffc62",
+    "bookingId": "3c916294-d540-49a2-a9e4-99e4c427f9a0",
+    "method": "CARD",
+    "amount": 790.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-01-30"
+  },
+  {
+    "paymentId": "56acb204-7c67-429e-bf10-ac757e193bfc",
+    "bookingId": "10d52666-1077-4797-bb78-b66e2758d4d0",
+    "method": "NET_BANKING",
+    "amount": 560.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-01-30"
+  },
+  {
+    "paymentId": "e6a87c21-1239-4f03-88f3-65f951e36145",
+    "bookingId": "6dac12ac-f3a3-461e-9333-be3893891865",
+    "method": "UPI",
+    "amount": 790.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-01-30"
+  },
+  {
+    "paymentId": "ef23e72a-f6c9-427a-942b-d7f702ff4779",
+    "bookingId": "f79f0b27-33ee-49b8-878d-6b7af70d11ea",
+    "method": "UPI",
+    "amount": 790.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-01-30"
+  },
+  {
+    "paymentId": "7365eaea-3e6c-4b5a-87e6-2a12b0ad4abb",
+    "bookingId": "ce64138c-a780-41fe-b4fd-a8f9df152099",
+    "method": "CARD",
+    "amount": 560.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-01-30"
+  },
+  {
+    "paymentId": "c77d48e5-919b-4965-a7ff-915147ac9762",
+    "bookingId": "9cbfc223-88c9-4e6c-a32a-16d3e395046e",
+    "method": "CARD",
+    "amount": 1020.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-01-30"
+  },
+  {
+    "paymentId": "077883d4-5e99-4487-a0b7-656a8ef6dfc7",
+    "bookingId": "0fc8bfeb-5891-4940-bc12-0420bc77973c",
+    "method": "CARD",
+    "amount": 1850.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-01-30"
+  },
+  {
+    "paymentId": "d9fd2315-3be7-4759-b86e-953748cf5436",
+    "bookingId": "55b221a3-f37c-419f-99f0-0515013419fd",
+    "method": "UPI",
+    "amount": 1300.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-01-31"
+  },
+  {
+    "paymentId": "17c7fa0a-d1dc-4eec-8992-3f27fefde028",
+    "bookingId": "79398b2c-94fa-4a63-a883-a4f5c278f8c6",
+    "method": "UPI",
+    "amount": 500.0,
+    "status": "FAILED",
+    "paymentDate": "2026-01-31"
+  },
+  {
+    "paymentId": "4c6c444f-ffa5-4609-91dc-c7278694104d",
+    "bookingId": "6fa514c7-850c-4368-9cad-1a3da1629dc7",
+    "method": "UPI",
+    "amount": 1350.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-01-31"
+  },
+  {
+    "paymentId": "f5749327-b298-4a6d-806b-cce6648b067f",
+    "bookingId": "8f481747-2de3-4800-a736-d1e41bef5ac5",
+    "method": "UPI",
+    "amount": 560.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-01-31"
+  },
+  {
+    "paymentId": "3d988d32-8b3e-48a5-af9a-b3893abd65e4",
+    "bookingId": "0e2fcca0-b20c-4f85-b512-dbf94fdd9022",
+    "method": "UPI",
+    "amount": 16200.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-02-02"
+  },
+  {
+    "paymentId": "75e5e043-8b98-47a4-955d-fc7836641bd6",
+    "bookingId": "329fa13c-9ee9-402d-bc73-77462194cc6b",
+    "method": "UPI",
+    "amount": 500.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-02-02"
+  },
+  {
+    "paymentId": "34febfe8-cc2b-41ab-8c94-d73e77c19939",
+    "bookingId": "35ec8f89-f964-486e-9527-78f076e18834",
+    "method": "CARD",
+    "amount": 500.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-02-03"
+  },
+  {
+    "paymentId": "1d3078ef-4a64-4f69-ac23-4b93527196ad",
+    "bookingId": "e374831c-ba92-46df-afb3-5cd41d4fde5b",
+    "method": "NET_BANKING",
+    "amount": 700.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-02-03"
+  },
+  {
+    "paymentId": "23386e40-1b3d-43f7-b802-e96e351e5abb",
+    "bookingId": "628a6ad0-48d4-461e-88dd-452aa013698a",
+    "method": "UPI",
+    "amount": 1300.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-02-03"
+  },
+  {
+    "paymentId": "f817df90-0b8c-4a62-b37a-b9790bedb2cd",
+    "bookingId": "bc4f32ab-a217-4e22-b293-745aa3dfd47e",
+    "method": "UPI",
+    "amount": 700.0,
+    "status": "SUCCESS",
+    "paymentDate": "2026-02-03"
+  }
+]

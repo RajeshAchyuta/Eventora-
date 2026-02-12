@@ -1,0 +1,132 @@
+[
+  {
+    "eventId": "EVT-F1EA2875",
+    "name": "Dsp Music Concert",
+    "location": "Hyd",
+    "date": "2026-02-12",
+    "type": "MUSIC",
+    "maxParticipants": 50,
+    "availableSeats": 44,
+    "basePrice": 250.0
+  },
+  {
+    "eventId": "EVT-6D4C2565",
+    "name": "AR",
+    "location": "vizag",
+    "date": "2026-02-12",
+    "type": "MUSIC",
+    "maxParticipants": 50,
+    "availableSeats": 50,
+    "basePrice": 230.0
+  },
+  {
+    "eventId": "EVT-AFD5F5BA",
+    "name": "Volley Ball",
+    "location": "Hyd",
+    "date": "2026-02-13",
+    "type": "SPORTS",
+    "maxParticipants": 50,
+    "availableSeats": 46,
+    "basePrice": 200.0
+  },
+  {
+    "eventId": "EVT-CDB2C868",
+    "name": "dsp",
+    "location": "hyd",
+    "date": "2026-02-14",
+    "type": "MUSIC",
+    "maxParticipants": 30,
+    "availableSeats": 18,
+    "basePrice": 250.0
+  },
+  {
+    "eventId": "EVT-19DB2125",
+    "name": "OnePiece",
+    "location": "Hyd",
+    "date": "2026-11-15",
+    "type": "MOVIE",
+    "maxParticipants": 100,
+    "availableSeats": 100,
+    "basePrice": 299.0
+  },
+  {
+    "eventId": "EVT-7D5971DB",
+    "name": "rewdf",
+    "location": "hy",
+    "date": "2026-06-07",
+    "type": "MOVIE",
+    "maxParticipants": 200,
+    "availableSeats": 200,
+    "basePrice": 678.0
+  },
+  {
+    "eventId": "EVT-8256272F",
+    "name": "AR Rahaamam",
+    "location": "vizag",
+    "date": "2026-02-16",
+    "type": "MUSIC",
+    "maxParticipants": 40,
+    "availableSeats": 37,
+    "basePrice": 400.0
+  },
+  {
+    "eventId": "EVT-F1FC2D68",
+    "name": "food",
+    "location": "hyd-Banjarahills",
+    "date": "2026-03-04",
+    "type": "FOOD",
+    "maxParticipants": 10,
+    "availableSeats": 10,
+    "basePrice": 1000.0
+  },
+  {
+    "eventId": "EVT-8CF34EC7",
+    "name": "\"Grand Canyon of India\"",
+    "location": "Gandikota",
+    "date": "2026-04-21",
+    "type": "TRAVEL",
+    "maxParticipants": 50,
+    "availableSeats": 46,
+    "basePrice": 4500.0
+  },
+  {
+    "eventId": "EVT-4B08E6FD",
+    "name": "\"Bhavani Island\"",
+    "location": "Vijayawada",
+    "date": "2026-06-02",
+    "type": "TRAVEL",
+    "maxParticipants": 100,
+    "availableSeats": 100,
+    "basePrice": 3000.0
+  },
+  {
+    "eventId": "EVT-F65E5E38",
+    "name": "Dsp concert",
+    "location": "Hyd",
+    "date": "2026-02-13",
+    "type": "MUSIC",
+    "maxParticipants": 30,
+    "availableSeats": 26,
+    "basePrice": 200.0
+  },
+  {
+    "eventId": "EVT-CDDD10B4",
+    "name": "Java Hackthon",
+    "location": "Hyd",
+    "date": "2026-02-13",
+    "type": "TECH",
+    "maxParticipants": 30,
+    "availableSeats": 30,
+    "basePrice": 200.0
+  },
+  {
+    "eventId": "EVT-1AC3C95F",
+    "name": "anup rubens conecrt",
+    "location": "Vizag",
+    "date": "2026-02-14",
+    "type": "MUSIC",
+    "maxParticipants": 30,
+    "availableSeats": 27,
+    "basePrice": 200.0
+  }
+]
